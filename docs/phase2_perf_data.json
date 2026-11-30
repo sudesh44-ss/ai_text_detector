@@ -1,0 +1,77 @@
+{
+  "100": {
+    "actual_words": 100,
+    "sentence_count": 9,
+    "paragraph_count": 1,
+    "mean_latency_ms": 1.94,
+    "median_latency_ms": 1.92,
+    "p95_latency_ms": 2.75,
+    "peak_ram_mb": 202.16,
+    "breakdown_ms": {
+      "text_processing_segmentation": 0.33,
+      "statistical_engine": 0.29,
+      "linguistic_engine": 0.37,
+      "classifier_inference": 0.15
+    }
+  },
+  "1000": {
+    "actual_words": 1000,
+    "sentence_count": 82,
+    "paragraph_count": 1,
+    "mean_latency_ms": 9.49,
+    "median_latency_ms": 9.54,
+    "p95_latency_ms": 9.71,
+    "peak_ram_mb": 204.13,
+    "breakdown_ms": {
+      "text_processing_segmentation": 4.27,
+      "statistical_engine": 1.86,
+      "linguistic_engine": 3.79,
+      "classifier_inference": 0.74
+    }
+  },
+  "5000": {
+    "actual_words": 5000,
+    "sentence_count": 409,
+    "paragraph_count": 1,
+    "mean_latency_ms": 75.55,
+    "median_latency_ms": 65.91,
+    "p95_latency_ms": 96.17,
+    "peak_ram_mb": 205.63,
+    "breakdown_ms": {
+      "text_processing_segmentation": 28.26,
+      "statistical_engine": 8.74,
+      "linguistic_engine": 15.08,
+      "classifier_inference": 2.39
+    }
+  },
+  "10000": {
+    "actual_words": 10000,
+    "sentence_count": 817,
+    "paragraph_count": 1,
+    "mean_latency_ms": 90.33,
+    "median_latency_ms": 89.82,
+    "p95_latency_ms": 96.33,
+    "peak_ram_mb": 207.66,
+    "breakdown_ms": {
+      "text_processing_segmentation": 32.57,
+      "statistical_engine": 10.83,
+      "linguistic_engine": 27.99,
+      "classifier_inference": 3.78
+    }
+  },
+  "30000": {
+    "actual_words": 30000,
+    "sentence_count": 2449,
+    "paragraph_count": 1,
+    "mean_latency_ms": 274.3,
+    "median_latency_ms": 263.65,
+    "p95_latency_ms": 302.67,
+    "peak_ram_mb": 216.48,
+    "breakdown_ms": {
+      "text_processing_segmentation": 110.62,
+      "statistical_engine": 37.75,
+      "linguistic_engine": 79.17,
+      "classifier_inference": 14.02
+    }
+  }
+}

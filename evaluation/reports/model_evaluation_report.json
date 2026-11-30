@@ -1,0 +1,84 @@
+{
+  "total_samples": 7,
+  "accuracy": 0.8571,
+  "precision": 1.0,
+  "recall": 0.6667,
+  "f1_score": 0.8,
+  "false_positive_rate": 0.0,
+  "academic_false_positive_rate": 0.0,
+  "avg_latency_ms": 0.85,
+  "min_latency_ms": 0.51,
+  "max_latency_ms": 2.54,
+  "sample_breakdown": [
+    {
+      "sample_id": 1,
+      "domain": "academic",
+      "true_type": "Human",
+      "pred_human_score": 75.2,
+      "pred_ai_score": 24.8,
+      "classification": "Moderate human-like signals",
+      "reliability": "HIGH",
+      "latency_ms": 2.54
+    },
+    {
+      "sample_id": 2,
+      "domain": "academic",
+      "true_type": "Human",
+      "pred_human_score": 62.1,
+      "pred_ai_score": 37.9,
+      "classification": "Mixed or uncertain signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 0.66
+    },
+    {
+      "sample_id": 3,
+      "domain": "essay",
+      "true_type": "Human",
+      "pred_human_score": 62.1,
+      "pred_ai_score": 37.9,
+      "classification": "Mixed or uncertain signals",
+      "reliability": "HIGH",
+      "latency_ms": 0.65
+    },
+    {
+      "sample_id": 4,
+      "domain": "article",
+      "true_type": "Human",
+      "pred_human_score": 62.1,
+      "pred_ai_score": 37.9,
+      "classification": "Mixed or uncertain signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 0.52
+    },
+    {
+      "sample_id": 5,
+      "domain": "ai_essay",
+      "true_type": "AI",
+      "pred_human_score": 21.7,
+      "pred_ai_score": 78.3,
+      "classification": "Strong AI-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 0.53
+    },
+    {
+      "sample_id": 6,
+      "domain": "ai_essay",
+      "true_type": "AI",
+      "pred_human_score": 21.7,
+      "pred_ai_score": 78.3,
+      "classification": "Strong AI-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 0.53
+    },
+    {
+      "sample_id": 7,
+      "domain": "edited_ai",
+      "true_type": "AI",
+      "pred_human_score": 50.0,
+      "pred_ai_score": 50.0,
+      "classification": "Moderate AI-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 0.51
+    }
+  ]
+}

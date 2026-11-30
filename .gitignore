@@ -1,0 +1,129 @@
+# ==============================================================================
+# Git Ignore Configuration for VeritasAI / AI Text Detector
+# Architecture: FastAPI (Python 3.11) + Next.js 15 (React 19 / TypeScript)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Environment Variables & Local Secrets
+# ------------------------------------------------------------------------------
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local
+
+# Allow example / template environment configuration files
+!.env.example
+!.env.template
+
+# ------------------------------------------------------------------------------
+# 2. Python & Virtual Environments (Backend & Evaluation)
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python packaging & distribution build artifacts
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ------------------------------------------------------------------------------
+# 3. Testing & Coverage Artifacts
+# ------------------------------------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Playwright & Vitest test reports / artifacts
+test-results/
+playwright-report/
+blob-report/
+
+# ------------------------------------------------------------------------------
+# 4. Node.js & Next.js Frontend
+# ------------------------------------------------------------------------------
+# Dependency directory
+node_modules/
+
+# Next.js build output and build caches
+.next/
+out/
+
+# Debug and package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Next.js / Turbopack cache
+.turbo/
+
+# ------------------------------------------------------------------------------
+# 5. Machine Learning Models, Heavy Binaries & Caches
+# Note: GitHub hard-caps single file uploads at 100 MB.
+# Fine-tuned weights (*.safetensors ~500MB) and serialized pipelines must not be tracked.
+# ------------------------------------------------------------------------------
+evaluation/models/
+models_cache/
+temp_processing/
+
+# Model weights and checkpoint binary formats
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+*.pickle
+*.h5
+
+# ------------------------------------------------------------------------------
+# 6. Operating System Files
+# ------------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux / Editor backup files
+*~
+
+# ------------------------------------------------------------------------------
+# 7. IDE & Editor Configurations
+# ------------------------------------------------------------------------------
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+
+# VS Code workspace settings (preserve shared launch/tasks if created)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json

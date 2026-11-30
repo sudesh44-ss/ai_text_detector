@@ -1,0 +1,248 @@
+{
+  "benchmark_timestamp": "2026-11-28T09:29:22Z",
+  "total_evaluated_samples": 20,
+  "confusion_matrix": {
+    "true_positives_ai_caught": 1,
+    "false_positives_human_flagged": 0,
+    "true_negatives_human_verified": 10,
+    "false_negatives_ai_missed": 9
+  },
+  "metrics": {
+    "accuracy": 0.55,
+    "precision": 1.0,
+    "recall": 0.1,
+    "f1_score": 0.1818,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.9,
+    "academic_false_positive_rate": 0.0
+  },
+  "latency_profile_ms": {
+    "mean": 141.04,
+    "min": 102.57,
+    "max": 282.89,
+    "p95": 282.89
+  },
+  "peak_ram_mb": 1383.67,
+  "detailed_sample_outcomes": [
+    {
+      "sample_id": 1,
+      "domain": "human_academic",
+      "actual": "Human",
+      "pred_human_score": 99.0,
+      "pred_ai_score": 1.0,
+      "classification": "Moderate human-like signals",
+      "reliability": "HIGH",
+      "latency_ms": 150.39,
+      "outcome": "TN (Human correctly identified)"
+    },
+    {
+      "sample_id": 2,
+      "domain": "human_academic",
+      "actual": "Human",
+      "pred_human_score": 98.1,
+      "pred_ai_score": 1.9,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 125.7,
+      "outcome": "TN (Human correctly identified)"
+    },
+    {
+      "sample_id": 3,
+      "domain": "human_academic",
+      "actual": "Human",
+      "pred_human_score": 79.9,
+      "pred_ai_score": 20.1,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 142.59,
+      "outcome": "TN (Human correctly identified)"
+    },
+    {
+      "sample_id": 4,
+      "domain": "human_academic",
+      "actual": "Human",
+      "pred_human_score": 98.2,
+      "pred_ai_score": 1.8,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 131.24,
+      "outcome": "TN (Human correctly identified)"
+    },
+    {
+      "sample_id": 5,
+      "domain": "human_essay",
+      "actual": "Human",
+      "pred_human_score": 99.0,
+      "pred_ai_score": 1.0,
+      "classification": "Moderate human-like signals",
+      "reliability": "HIGH",
+      "latency_ms": 220.86,
+      "outcome": "TN (Human correctly identified)"
+    },
+    {
+      "sample_id": 6,
+      "domain": "human_essay",
+      "actual": "Human",
+      "pred_human_score": 99.0,
+      "pred_ai_score": 1.0,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 165.11,
+      "outcome": "TN (Human correctly identified)"
+    },
+    {
+      "sample_id": 7,
+      "domain": "human_essay",
+      "actual": "Human",
+      "pred_human_score": 89.7,
+      "pred_ai_score": 10.3,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 145.88,
+      "outcome": "TN (Human correctly identified)"
+    },
+    {
+      "sample_id": 8,
+      "domain": "human_essay",
+      "actual": "Human",
+      "pred_human_score": 96.2,
+      "pred_ai_score": 3.8,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 135.25,
+      "outcome": "TN (Human correctly identified)"
+    },
+    {
+      "sample_id": 9,
+      "domain": "ai_gpt4",
+      "actual": "AI",
+      "pred_human_score": 42.4,
+      "pred_ai_score": 57.6,
+      "classification": "Moderate AI-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 116.56,
+      "outcome": "TP (AI correctly caught)"
+    },
+    {
+      "sample_id": 10,
+      "domain": "ai_gpt4",
+      "actual": "AI",
+      "pred_human_score": 83.4,
+      "pred_ai_score": 16.6,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 103.43,
+      "outcome": "FN (AI missed)"
+    },
+    {
+      "sample_id": 11,
+      "domain": "ai_gpt4",
+      "actual": "AI",
+      "pred_human_score": 87.6,
+      "pred_ai_score": 12.4,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 126.89,
+      "outcome": "FN (AI missed)"
+    },
+    {
+      "sample_id": 12,
+      "domain": "ai_claude",
+      "actual": "AI",
+      "pred_human_score": 71.1,
+      "pred_ai_score": 28.9,
+      "classification": "Mixed or uncertain signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 143.55,
+      "outcome": "FN (AI missed)"
+    },
+    {
+      "sample_id": 13,
+      "domain": "ai_claude",
+      "actual": "AI",
+      "pred_human_score": 63.7,
+      "pred_ai_score": 36.3,
+      "classification": "Mixed or uncertain signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 108.65,
+      "outcome": "FN (AI missed)"
+    },
+    {
+      "sample_id": 14,
+      "domain": "ai_gemini",
+      "actual": "AI",
+      "pred_human_score": 81.7,
+      "pred_ai_score": 18.3,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 105.9,
+      "outcome": "FN (AI missed)"
+    },
+    {
+      "sample_id": 15,
+      "domain": "ai_gemini",
+      "actual": "AI",
+      "pred_human_score": 87.1,
+      "pred_ai_score": 12.9,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 117.31,
+      "outcome": "FN (AI missed)"
+    },
+    {
+      "sample_id": 16,
+      "domain": "ai_llama",
+      "actual": "AI",
+      "pred_human_score": 96.6,
+      "pred_ai_score": 3.4,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 102.57,
+      "outcome": "FN (AI missed)"
+    },
+    {
+      "sample_id": 17,
+      "domain": "ai_llama",
+      "actual": "AI",
+      "pred_human_score": 81.0,
+      "pred_ai_score": 19.0,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 167.76,
+      "outcome": "FN (AI missed)"
+    },
+    {
+      "sample_id": 18,
+      "domain": "human_edited_ai",
+      "actual": "AI",
+      "pred_human_score": 98.8,
+      "pred_ai_score": 1.2,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 282.89,
+      "outcome": "FN (AI missed)"
+    },
+    {
+      "sample_id": 19,
+      "domain": "human_edited_ai",
+      "actual": "Human",
+      "pred_human_score": 50.0,
+      "pred_ai_score": 50.0,
+      "classification": "Moderate AI-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 125.57,
+      "outcome": "TN (Human correctly identified)"
+    },
+    {
+      "sample_id": 20,
+      "domain": "human_edited_ai",
+      "actual": "Human",
+      "pred_human_score": 99.0,
+      "pred_ai_score": 1.0,
+      "classification": "Moderate human-like signals",
+      "reliability": "MEDIUM",
+      "latency_ms": 102.66,
+      "outcome": "TN (Human correctly identified)"
+    }
+  ]
+}
